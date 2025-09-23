@@ -1,0 +1,55 @@
+#mainimg {
+    display: flex;
+    justify-content: center;
+}
+
+#mainimg> img{
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+    margin: 20px;}
+
+#thumimg > img {
+    width: 80px;
+    height: 80px;
+
+    border-radius: 10px;
+    margin: 10px;
+
+    box-sizing: border-box;
+}
+
+#thumimg {
+    display: flex;
+    justify-content: center;
+}
+
+#thumimg >img:hover {
+    cursor: pointer;
+    border: 2px solid black;
+}
+
+#bt{   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+button {
+    background-color: rgb(54, 54, 79);
+
+}
+
+button:hover {
+    background-color: blanchedalmond;
+    color: rgb(54, 54, 79);
+}
+
+
+footer > ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+}

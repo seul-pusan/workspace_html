@@ -1,0 +1,64 @@
+#ihtml {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+
+#ihtml> img {
+  width: 300px;
+  height: 300px;
+
+  padding: 0px;
+  margin: 10px;
+}
+
+
+.bt:hover {
+    cursor: pointer;
+    background-color: rgb(255, 220, 178);
+    color:rgb(54, 54, 79) ;
+}
+
+#bt{   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+button {
+    background-color: rgb(54, 54, 79);
+  font-size: large;
+}
+
+#pre {
+  left: -40px;
+}
+ #next{
+  right: -40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer> ul {
+  display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+
+}
+
